@@ -1,0 +1,12 @@
+aiogram==3.15.0
+aiohttp==3.9.5
+asyncpg==0.29.0
+python-dotenv==1.0.1
+Flask==3.0.0
+psycopg2-binary==2.9.9
+requests==2.31.0
+Pillow==12.1.1
+google-generativeai
+openai
+anthropic
+googlesearch-python
